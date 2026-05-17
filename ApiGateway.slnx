@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="jwtsettings.json" />
+  </Folder>
+  <Project Path="ApiGateway/ApiGateway.csproj" />
+  <Project Path="AuthService/AuthService.csproj" Id="33c1875f-addc-463a-aed4-c776b12e19c1" />
+  <Project Path="GenericResponse/GenericResponse.csproj" Id="0cf2aed3-3441-4c1c-8850-33a20b3334ae" />
+  <Project Path="OrdersService/OrdersService.csproj" />
+  <Project Path="ProductsServices/ProductsServices.csproj" />
+</Solution>

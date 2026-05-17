@@ -1,0 +1,11 @@
+{
+  "JWT": {
+    "Key": "f3b8840eb591fef4cbbf991305042f717e121713fecf3ed7ebdc0dc4a406fa90",
+    "Issuer": "AuthService",
+    "Audience": "AuthServiceUsers"
+  },
+  "Admin": {
+    "Email": "admin@test.com",
+    "Password": "Admin123"
+  }
+  }
